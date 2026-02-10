@@ -1,7 +1,7 @@
 # DIWAKAR KUMAR
 **Engineering Lead | AI/ML & Cloud Solutions Developer**
 
-📧 ``diwakarthakur@hotmail.com`` | 🔗 In: ``https://www.linkedin.com/in/the-wakar/``
+📧 [diwxxxxxxx@hotmail.com](mailto:diwakarthakur@hotmail.com) | 🔗 In: [https://www.linkedin.com/in/the-wakar/](https://www.linkedin.com/in/the-wakar/)
 
 ---
 
